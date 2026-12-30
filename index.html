@@ -11,7 +11,7 @@
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--ink);
          font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
-         line-height:1.65; }
+         line-height:1.65; word-break:keep-all; overflow-wrap:break-word; }
   main { max-width:640px; margin:0 auto; padding:48px 20px 64px; }
   header { text-align:center; }
   header img { width:112px; height:112px; border-radius:26px; box-shadow:0 6px 20px rgba(0,0,0,.12); }
@@ -45,6 +45,7 @@
       <li>만든 하루를 영상이나 사진으로 갤러리에 저장해요.</li>
       <li>생일·기념일마다 해마다 쓴 하루를 모아 보고, 1년 전 오늘을 다시 만나요.</li>
       <li>달력과 즐겨찾기로 지난 하루를 쉽게 찾아요.</li>
+      <li>둘만의 방을 만들어 직접 고른 하루를 서로 보여 주고 나란히 봐요 (함께 하기).</li>
     </ul>
   </section>
 
@@ -54,9 +55,11 @@
   </section>
 
   <section>
-    <h2>내 하루는 내 폰에만</h2>
-    <p style="margin:0">사진, 영상, 목소리, 글은 폰 안에만 저장돼요. 저희 서버로 보내지 않아요.
-      자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에서 볼 수 있어요.</p>
+    <h2>내 하루는 내 폰에</h2>
+    <p style="margin:0 0 8px">사진, 영상, 목소리, 글은 폰 안에 저장돼요. 저희 서버로 보내지 않아요.</p>
+    <p style="margin:0 0 8px">"함께 하기"를 쓰면, 직접 고른 하루만 암호로 잠가서 내 구글 드라이브에 올려요.
+      이때 구글 계정에서 받는 권한은 하루가 만든 드라이브 파일만 다루는 것 하나예요. 드라이브의 다른 파일은 볼 수 없어요.</p>
+    <p style="margin:0">자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에서 볼 수 있어요.</p>
   </section>
 
   <section>
@@ -69,7 +72,10 @@
     <p style="margin:0">Keep your day as a story with photos, videos and your own voice.
       Decorate it with free themes, trim your videos, and save it as a video or photo.
       Everything is free; buy Remove Ads once if you don't want ads.
-      Everything stays on your phone. <a href="privacy.html#en">Privacy policy</a> ·
+      Your days are saved on your phone and never sent to our servers.
+      If you use Together, only the days you choose are encrypted and uploaded to your own Google Drive,
+      so you and one other person can see each other's days. Haru can only access the Drive files it created.
+      <a href="privacy.html#en">Privacy policy</a> ·
       <a href="mailto:modelcsh@naver.com">Contact</a></p>
   </section>
 
